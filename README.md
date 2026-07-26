@@ -26,16 +26,23 @@ Using the app does not affect receiving emails in your mail clients — you will
 
 Features:
 
-Voice typing with speech recognition
-Text-to-speech
-Send spoken or selected text to your local Ollama AI
-Supports both English and Russian
-Seamless integration with Notepad++
-For detailed setup and usage instructions, see Help in the plugin menu.
+- Completely local solution.
+
+- Voice typing with speech recognition
+
+- Text-to-speech
+
+- Send spoken or selected text to your local Ollama AI
+
+- Supports English and Russian interface languages ​​and 19 voice model languages.
+
+- Seamless integration with Notepad++
+
+- For detailed setup and usage instructions, see Help in the plugin menu.
 
 🛠️ Installation:
 
-Extract NppVoicePlugin.zip into the Notepad++ plugins folder.
+Install from the Notepad++ plugin manager or unzip NppVoicePlugin.zip into the Notepad++ plugins folder if installing manually.
 
 Path: Plugins → Open Plugins Folder in the Notepad++ menu.
 
