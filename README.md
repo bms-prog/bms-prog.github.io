@@ -32,7 +32,7 @@ Features:
 
 - Text-to-speech
 
-- Send spoken or selected text to your local Ollama AI
+- Send spoken or selected or spoken + selected  text to your local Ollama AI
 
 - Supports English and Russian interface languages ​​and 19 voice model languages.
 
