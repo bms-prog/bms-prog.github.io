@@ -38,6 +38,8 @@ Features:
 
 - Seamless integration with Notepad++
 
+- The ability to use text files as context for AI queries. 
+
 - For detailed setup and usage instructions, see Help in the plugin menu.
 
 🛠️ Installation:
