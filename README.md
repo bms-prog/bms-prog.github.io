@@ -1,7 +1,7 @@
 ![hat logo](img/up_pic.jpg)
 
 
-## MailSnare (Ads)
+## MailSnare (Ads) 
 
 ![VoicePlugin logo](img/mailsnareicon.png)
 
