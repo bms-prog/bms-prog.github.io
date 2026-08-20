@@ -68,7 +68,9 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 ⚠️ Attention
 - After installation, open the "Help" section and read the activation information.
+  
 - 1 PC program - 1 PC
+  
 - 1 Android program - 1 phone
 
 
