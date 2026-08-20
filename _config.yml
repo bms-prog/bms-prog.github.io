@@ -3,3 +3,9 @@ logo: "img/logo_hc.jpg"
 title: Honest Cats Team
 email: bms.prog.logic@gmail.com
 description: We try our best, but our paws ... 🐾
+
+plugins:
+  - jekyll-include-cache
+
+include:
+  - assets/css/style.css
