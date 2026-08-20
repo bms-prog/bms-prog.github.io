@@ -79,12 +79,12 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 ![VoicePlugin logo](img/logo_2_small.png)
 
-[Download for test PC version](https://cutt.ly/ntVRWqXe)
+[Download for test PC version](https://cutt.ly/ntVRWqXe) or [link 2](https://logicmaster2.gumroad.com/l/sjkvaor)
 
 [Download for test Android version](https://cutt.ly/9yaZWZAE)
 
 
-[Activate both program](https://cutt.ly/UydCxz3y)
+[Website + activation of both programs](https://cutt.ly/UydCxz3y)
 
 📝 Unofficial Lovense Local Controller (ULLC) is Funscript‑enabled PC and Android software designed to control Lovense Solace Pro and Lovense Ferri toys.
 
@@ -110,6 +110,5 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
     |\__/,|   (`\
   _.|o o  |_   ) )
 -(((---(((--------
-
-HC Team, 2026
 ```
+[HC Team](mailto:bms.prog.logic@gmail.com), 2026
