@@ -55,7 +55,7 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 ## ULLC 
 
-![VoicePlugin logo](logo_2_small.png)
+![VoicePlugin logo](img/logo_2_small.png)
 
 [Download for test PC version](https://cutt.ly/ntVRWqXe)
 
