@@ -31,6 +31,10 @@ Using the app does not affect receiving emails in your mail clients — you will
  
 <br>
 
+***
+
+<br>
+
 ## NppVoicePlugin
 
 ![VoicePlugin logo](img/nppvoiceplugin.png)
@@ -75,6 +79,10 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 <br>
 
+***
+
+<br>
+
 ## ULLC 
 
 ![VoicePlugin logo](img/logo_2_small.png)
@@ -106,9 +114,6 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 <br>
 
-```text
-    |\__/,|   (`\
-  _.|o o  |_   ) )
--(((---(((--------
-```
+![text_cat](img/test_cat.png)
+
 [HC Team](mailto:bms.prog.logic@gmail.com), 2026
