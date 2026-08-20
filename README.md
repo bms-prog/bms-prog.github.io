@@ -1,5 +1,13 @@
 ![hat logo](img/up_pic.jpg)
 
+- [MailSnare (Ads)](#mailsnare-ads)
+- [NppVoicePlugin](#nppvoiceplugin)
+- [ULLC](#ullc)
+
+  
+***
+
+<br>
 
 ## MailSnare (Ads) 
 
@@ -15,6 +23,7 @@ Using the app does not affect receiving emails in your mail clients — you will
 
 ⚠️ To ensure the app works properly and notifies you of important emails as quickly as possible, go to the app's system settings and set "Battery management" to "Unlimited," enable app notifications, and disable "Remove permissions and free up space."
 
+<br>
 
 ## NppVoicePlugin
 
@@ -54,6 +63,7 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 ⚠️ After installation, read the Help in the NppVoicePlugin plugin menu and install the remaining components.
 
+<br>
 
 ## ULLC 
 
