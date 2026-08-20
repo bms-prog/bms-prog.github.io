@@ -106,7 +106,7 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 <br>
 
-```bash
+```text
     |\__/,|   (`\
   _.|o o  |_   ) )
 -(((---(((--------
