@@ -22,6 +22,8 @@ Using the app does not affect receiving emails in your mail clients — you will
 
 [Download from Git](https://github.com/bms-prog/NppVoicePlugin)
 
+[FAQ](https://sites.google.com/view/nppvoiceplugin/frequently-asked-questions)
+
 📝 Boost your productivity! Dictate text, read selected text aloud, and send spoken or selected text directly to your local Ollama AI.
 
 Features:
