@@ -3,6 +3,44 @@
 
 @import "{{ site.theme }}";
 
+/* ---------- заголовок раздела с иконкой справа ---------- */
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 1.5em 0 .5em;
+}
+
+.section-head h2 {
+  margin: 0;
+}
+
+.tip-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  color: inherit;
+  text-decoration: none;
+  opacity: .8;
+  transition: opacity .15s ease, background-color .15s ease;
+}
+
+.tip-link:hover {
+  opacity: 1;
+  background-color: rgba(127, 127, 127, .16);
+}
+
+.tip-link img,
+.tip-link svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #121212;
@@ -21,4 +59,14 @@
     background-color: #1e1e1e;
     color: #dcdcdc;
   }
+
+  .tip-link:hover {
+    background-color: rgba(255, 255, 255, .12);
+  }
+
+  /* если иконка — тёмная картинка, раскомментируйте:
+  .tip-link img {
+    filter: invert(1) brightness(1.5);
+  }
+  */
 }
