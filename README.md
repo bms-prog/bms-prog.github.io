@@ -1,6 +1,11 @@
 ![hat logo](img/up_pic.jpg)
 
-## Projects
+<div class="section-head">
+  <h2>Projects</h2>
+  <a class="tip" href="https://ko-fi.com/bmsprog" title="Tip">
+    <img src="img/tip.png" alt="Tip" width="24">
+  </a>
+</div>
 - [MailSnare (Ads)](#mailsnare-ads)
 - [NppVoicePlugin](#nppvoiceplugin)
 - [ULLC](#ullc)
