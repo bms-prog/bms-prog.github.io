@@ -2,7 +2,7 @@
 
 <div class="section-head">
   <h2 id="projects">Projects</h2>
-  <a class="tip-link" href="https://ko-fi.com/bmsprog" title="Tip" aria-label="Tip">
+  <a class="tip-link" href="https://ko-fi.com/bmsprog" title="Buy some milk" aria-label="Tip">
     <img src="img/kofi.png" alt="Tip">
   </a>
 </div>
