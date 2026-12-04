@@ -91,23 +91,27 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 ## ULLC 
 
-![VoicePlugin logo](img/logo_2_small.png)
+<details>
+<summary>ULLC — описание, загрузки и активация</summary>
 
-[Download for test PC version](https://cutt.ly/ntVRWqXe) or [link 2](https://logicmaster2.gumroad.com/l/sjkvaor)
+<p><img src="img/logo_2_small.png" alt="VoicePlugin logo" width="120"></p>
 
-[Download for test Android version](https://cutt.ly/9yaZWZAE)
+<p><a href="https://cutt.ly/ntVRWqXe">Download for test PC version</a> or <a href="https://cutt.ly/UydCxz3y">link 2</a></p>
 
+<p><a href="https://cutt.ly/9yaZWZAE">Download for test Android version</a></p>
 
-[Website + activation of both programs](https://cutt.ly/UydCxz3y)
+<p><a href="https://cutt.ly/UydCxz3y">Website + activation of both programs</a></p>
 
-📝 Unofficial Lovense Local Controller (ULLC) is Funscript‑enabled PC and Android software designed to control Lovense Solace Pro and Lovense Ferri toys.
+<p>📝 Unofficial Lovense Local Controller (ULLC) is Funscript‑enabled PC and Android software designed to control Lovense Solace Pro and Lovense Ferri toys.</p>
 
-⚠️ Attention
-- After installation, open the "Help" section and read the activation information.
-  
-- 1 PC program - 1 PC
-  
-- 1 Android program - 1 phone
+<p>⚠️ Attention</p>
+<ul>
+  <li>After installation, open the "Help" section and read the activation information.</li>
+  <li>1 PC program - 1 PC</li>
+  <li>1 Android program - 1 phone</li>
+</ul>
+
+</details>
 
 <br>
 
