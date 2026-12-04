@@ -91,9 +91,6 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
 
 ## ULLC 
 
-<details>
-<summary>ULLC — описание, загрузки и активация</summary>
-
 <p><img src="img/logo_2_small.png" alt="VoicePlugin logo" width="120"></p>
 
 <p><a href="https://cutt.ly/ntVRWqXe">Download for test PC version</a> or <a href="https://cutt.ly/UydCxz3y">link 2</a></p>
@@ -110,8 +107,6 @@ Example: C:\Program Files\Notepad++\plugins\NppVoicePlugin\
   <li>1 PC program - 1 PC</li>
   <li>1 Android program - 1 phone</li>
 </ul>
-
-</details>
 
 <br>
 
